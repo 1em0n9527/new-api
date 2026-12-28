@@ -3686,6 +3686,7 @@
     "Listing also depends on metadata visibility and the user’s group access.": "Отображение также зависит от настроек видимости метаданных и доступа пользователя к группам.",
     "Listing hidden": "Скрыто",
     "Live refresh pauses when no task is running": "Автообновление приостанавливается, когда нет выполняемых задач",
+    "Live voice {{seconds}} seconds, price ${{price}} per minute, group ratio {{group_ratio}}": "Живой голос {{seconds}} с, цена ${{price}} за минуту, коэффициент группы {{group_ratio}}",
     "LLM Leaderboard": "Рейтинг LLM",
     "LLM prompt helper": "Помощник с промптом для LLM",
     "Load Balancing": "Балансировка нагрузки",

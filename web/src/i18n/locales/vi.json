@@ -3686,6 +3686,7 @@
     "Listing also depends on metadata visibility and the user’s group access.": "Việc hiển thị còn phụ thuộc vào cài đặt siêu dữ liệu và quyền truy cập nhóm của người dùng.",
     "Listing hidden": "Đã ẩn",
     "Live refresh pauses when no task is running": "Tự động làm mới tạm dừng khi không có tác vụ nào đang chạy",
+    "Live voice {{seconds}} seconds, price ${{price}} per minute, group ratio {{group_ratio}}": "Giọng nói trực tiếp {{seconds}} giây, giá ${{price}} mỗi phút, hệ số nhóm {{group_ratio}}",
     "LLM Leaderboard": "Bảng xếp hạng LLM",
     "LLM prompt helper": "Trợ lý prompt LLM",
     "Load Balancing": "Tải cân bằng",

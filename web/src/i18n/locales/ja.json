@@ -3686,6 +3686,7 @@
     "Listing also depends on metadata visibility and the user’s group access.": "表示はメタデータの表示設定とユーザーのグループアクセスにも依存します。",
     "Listing hidden": "非表示",
     "Live refresh pauses when no task is running": "実行中のタスクがない場合、自動更新は一時停止します",
+    "Live voice {{seconds}} seconds, price ${{price}} per minute, group ratio {{group_ratio}}": "ライブ音声 {{seconds}} 秒、1 分あたり ${{price}}、グループ倍率 {{group_ratio}}",
     "LLM Leaderboard": "LLM リーダーボード",
     "LLM prompt helper": "LLMプロンプトヘルパー",
     "Load Balancing": "ロードバランシング",

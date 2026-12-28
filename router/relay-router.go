@@ -79,6 +79,10 @@ func SetRelayRouter(router *gin.Engine) {
 	}
 	relayV1Router.Use(middleware.ModelRequestRateLimit())
 	{
+		// GPT-Live names its model in the first event, so the channel is selected
+		// after the upgrade.
+		relayV1Router.GET("/live/sessions", controller.LiveWebSocket)
+
 		// WebSocket 路由（统一到 Relay）
 		wsRouter := relayV1Router.Group("")
 		wsRouter.Use(middleware.Distribute())

@@ -15,6 +15,7 @@ import (
 const (
 	KindRealtime  = "realtime"
 	KindResponses = "responses"
+	KindLive      = "live"
 
 	defaultCloseReason = "channel disabled or deleted"
 	redisChannel       = "new-api:wsmanager:channel-close"

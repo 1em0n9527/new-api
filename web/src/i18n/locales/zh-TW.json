@@ -3686,6 +3686,7 @@
     "Listing also depends on metadata visibility and the user’s group access.": "是否顯示亦取決於中繼資料顯示策略及使用者可用群組。",
     "Listing hidden": "已隱藏",
     "Live refresh pauses when no task is running": "無任務執行時暫停自動重新整理",
+    "Live voice {{seconds}} seconds, price ${{price}} per minute, group ratio {{group_ratio}}": "語音通話 {{seconds}} 秒，每分鐘 ${{price}}，分組倍率 {{group_ratio}}",
     "LLM Leaderboard": "LLM 排行榜",
     "LLM prompt helper": "LLM 輔助設計提示詞",
     "Load Balancing": "負載平衡",
